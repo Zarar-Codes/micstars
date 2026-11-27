@@ -1,0 +1,8 @@
+{
+  "name": "Micstar Homes — House Plan Finder & Adaptable Living",
+  "description": "Interactive house plan discovery tool, Livable Housing Australia (LHA) Adaptable Living specifications, and Gympie region custom home case studies by Micstar Homes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
